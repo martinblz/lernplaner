@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Abitur-Lernplaner 2027</title>
+<link rel="manifest" href="manifest.json" />
+<link rel="apple-touch-icon" href="icon-180.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="Lernplaner" />
+<meta name="theme-color" content="#8b5cf6" />
+<link rel="stylesheet" href="style.css?v=16" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div>
+      <h1>Abitur-Lernplaner 2027</h1>
+      <div class="fach-meta" id="heute-anzeige"></div>
+    </div>
+    <div class="toolbar">
+      <button class="theme-toggle" id="btn-theme" title="Hell/Dunkel umschalten">🌓 Modus</button>
+      <button class="backup-btn" id="btn-backup" title="Aktuellen Stand als Datei sichern">⬇️ Backup</button>
+      <button class="restore-btn" id="btn-restore" title="Backup-Datei wieder einlesen">⬆️ Backup laden</button>
+      <input type="file" id="file-restore" accept="application/json" style="display:none" />
+    </div>
+  </header>
+
+  <div class="countdowns" id="countdowns"></div>
+
+  <section class="overall-progress">
+    <div class="progress-label"><span>Gesamtfortschritt (alle Fächer)</span><span id="overall-pct"></span></div>
+    <div class="progress-bar"><div id="overall-bar"></div></div>
+    <div id="overall-text" class="fach-meta"></div>
+  </section>
+
+  <section class="lernplan">
+    <h2>Lernplan bis 01.02.2027</h2>
+    <div id="lernplan-status" class="plan-status"></div>
+    <div id="lernplan-pensum" class="fach-meta"></div>
+    <div id="lernplan-rueckblick" class="rueckblick"></div>
+
+    <h3 id="lernplan-woche-titel">Diese Woche</h3>
+    <div class="woche-wrap">
+      <ul class="woche-liste" id="lernplan-woche"></ul>
+      <div class="ring-wrap">
+        <svg viewBox="0 0 110 110" width="110" height="110">
+          <circle class="ring-bg" cx="55" cy="55" r="48" />
+          <circle class="ring-fg" id="ring-fg" cx="55" cy="55" r="48" />
+        </svg>
+        <div class="ring-label">
+          <span id="ring-pct">0%</span>
+          <span>gesamt</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="filter-bar" id="filter-bar">
+    <span class="filter-label">Anzeigen:</span>
+    <button class="filter-btn" data-filter="alle" type="button">Alle</button>
+    <button class="filter-btn" data-filter="offen" type="button">Offen</button>
+    <button class="filter-btn" data-filter="unsicher" type="button">Unsicher</button>
+    <button class="filter-btn" data-filter="sicher" type="button">Sicher</button>
+  </div>
+
+  <main id="faecher-liste" class="faecher-grid"></main>
+
+  <section class="lernplan verlauf-section">
+    <h3>Zuletzt abgehakt</h3>
+    <div id="lernplan-verlauf-leer" class="fach-meta">Noch nichts abgehakt – erscheint hier, sobald du einen Punkt anklickst. Hier kannst du ihn auch wieder zurücksetzen.</div>
+    <ul class="punkte" id="lernplan-verlauf"></ul>
+  </section>
+
+</div>
+
+<script src="app.js?v=17"></script>
+</body>
+</html>

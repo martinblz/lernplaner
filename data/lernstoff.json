@@ -1,0 +1,3155 @@
+{
+  "faecher": [
+    {
+      "id": "wr",
+      "name": "Wirtschaft und Recht",
+      "pruefungsart": "schriftlich",
+      "pruefungsdatum": "2027-04-19",
+      "gewicht": 3,
+      "themenbereiche": [
+        {
+          "id": "wr-tb1",
+          "titel": "Grundlagen aus vorherigen Jahrgangsstufen",
+          "punkte": [
+            {
+              "id": "wr-tb1-p1",
+              "unterthema": "Grundlegende Prinzipien",
+              "text": "Gerechtigkeitskonzepte",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb1-p2",
+              "unterthema": "Grundlegende Prinzipien",
+              "text": "Solidarität/Subsidiarität",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "wr-tb2",
+          "titel": "Mikroökonomie (Marktprozesse)",
+          "punkte": [
+            {
+              "id": "wr-tb2-p3",
+              "unterthema": "Wirtschaftskreislaufmodell",
+              "text": "Einfacher und erweiterter Kreislauf (Haushalte, Unternehmen, Staat, Ausland, Banken)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb2-p4",
+              "unterthema": "Wirtschaftskreislaufmodell",
+              "text": "Rolle des Staates im Kreislauf",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb2-p5",
+              "unterthema": "Angebot und Nachfrage",
+              "text": "Gesetz von Angebot und Nachfrage",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb2-p6",
+              "unterthema": "Angebot und Nachfrage",
+              "text": "Marktgleichgewicht",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb2-p7",
+              "unterthema": "Angebot und Nachfrage",
+              "text": "Verschiebung der Kurven (determinierende Faktoren)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb2-p8",
+              "unterthema": "Angebot und Nachfrage",
+              "text": "Preisfunktionen (Lenkungs-, Auslese-, Informationsfunktion etc.)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb2-p9",
+              "unterthema": "Konsumenten- und Produzentenrente",
+              "text": "Bedeutung als Maß für Wohlfahrt",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb2-p10",
+              "unterthema": "Konsumenten- und Produzentenrente",
+              "text": "Auswirkungen staatlicher Eingriffe (z. B. Preisobergrenzen/-untergrenzen)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb2-p11",
+              "unterthema": "Elastizitäten (grundlegend)",
+              "text": "Preiselastizität der Nachfrage/Angebots",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb2-p12",
+              "unterthema": "Elastizitäten (grundlegend)",
+              "text": "Reaktion auf Preisänderungen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb2-p13",
+              "unterthema": "Marktformen und Marktversagen (kurz)",
+              "text": "Polypol, Oligopol, Monopol",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb2-p14",
+              "unterthema": "Marktformen und Marktversagen (kurz)",
+              "text": "Begriff Marktversagen (nur Überblick: z. B. Umwelt, öffentliche Güter)",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "wr-tb3",
+          "titel": "Wirtschaftsordnung und -systeme",
+          "punkte": [
+            {
+              "id": "wr-tb3-p15",
+              "unterthema": "Unterschied Wirtschaftssystem – Wirtschaftsordnung",
+              "text": "System = Strukturmodell (Markt-, Planwirtschaft)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb3-p16",
+              "unterthema": "Unterschied Wirtschaftssystem – Wirtschaftsordnung",
+              "text": "Ordnung = rechtlich-institutioneller Rahmen (freie vs. soziale Marktwirtschaft)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb3-p17",
+              "unterthema": "Merkmale verschiedener Systeme/Ordnungen",
+              "text": "Planwirtschaft, freie Marktwirtschaft, soziale Marktwirtschaft, Mischformen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb3-p18",
+              "unterthema": "Merkmale verschiedener Systeme/Ordnungen",
+              "text": "Rolle des Staates: minimal vs. regulierend",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb3-p19",
+              "unterthema": "Individualismus vs. Kollektivismus (Menschenbild)",
+              "text": "Begründung von Ordnungsmodellen",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "wr-tb4",
+          "titel": "Grundbegriffe wirtschaftlichen Handelns",
+          "punkte": [
+            {
+              "id": "wr-tb4-p20",
+              "unterthema": "Knappheit und Opportunitätskosten",
+              "text": "Begriffe wirtschaftliches Prinzip, Zielkonflikte",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb4-p21",
+              "unterthema": "Arbeitsteilung und Koordination über Märkte",
+              "text": "Warum Wirtschaftsordnungen notwendig sind",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb4-p22",
+              "unterthema": "Arbeitsteilung und Koordination über Märkte",
+              "text": "Bedeutung von Normen, Sanktionen, Vertragsfreiheit",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "wr-tb5",
+          "titel": "Allgemeine Kompetenzen",
+          "punkte": [
+            {
+              "id": "wr-tb5-p23",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Operatoren",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb5-p24",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Quellenarbeit",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb5-p25",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Umgang mit Gesetzbüchern",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb5-p26",
+              "unterthema": "Vorbereitung für eventuelle mündliche Nachprüfung",
+              "text": "Referieren",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "wr-tb6",
+          "titel": "Inhalte der 12. Jahrgangsstufe",
+          "punkte": [
+            {
+              "id": "wr-tb6-p27",
+              "unterthema": "BWL",
+              "text": "grundlegende unternehmerische Zielsetzungen im ökonomischen, ökologischen, sozialen, ethischen Bereich",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p28",
+              "unterthema": "BWL",
+              "text": "Wechselwirkungen unternehmerischer Zielsetzungen, kurz- und langfristige Perspektive",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p29",
+              "unterthema": "BWL",
+              "text": "Interessengruppen (Stakeholder) eines Unternehmens",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p30",
+              "unterthema": "BWL",
+              "text": "ausgewählte unternehmerische Entscheidungen in den Bereichen Beschaffung und Absatz, z. B. Bezug nachhaltig gewonnener Rohstoffe, Erschließung neuer Kundengruppen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p31",
+              "unterthema": "BWL",
+              "text": "Break-even-Analyse: Gewinnschwelle und maximaler Gewinn bei linearem Gesamtkosten- und Erlösverlauf, fixe und variable Kosten und deren Veränderungen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p32",
+              "unterthema": "BWL",
+              "text": "statisches Verfahren, z. B. Gewinnvergleichsrechnung, Amortisationsrechnung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p33",
+              "unterthema": "BWL",
+              "text": "grundlegende Arten der Finanzierung: Eigen- versus Fremdfinanzierung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p34",
+              "unterthema": "BWL",
+              "text": "Eigenkapital- und Umsatzrentabilität, Aussagekraft dieser Kennzahlen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p35",
+              "unterthema": "VWL – Gesamtwirtschaftliche Lage und volkswirtschaftliche Ziele",
+              "text": "Ziele des magischen Vierecks: stetiges und angemessenes Wirtschaftswachstum, hoher Beschäftigungsstand, Preisniveaustabilität, außenwirtschaftliches Gleichgewicht",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p36",
+              "unterthema": "VWL – Gesamtwirtschaftliche Lage und volkswirtschaftliche Ziele",
+              "text": "Modell des mittelfristigen Konjunkturzyklus",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p37",
+              "unterthema": "VWL – Gesamtwirtschaftliche Lage und volkswirtschaftliche Ziele",
+              "text": "Konjunkturindikatoren",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p38",
+              "unterthema": "VWL – Gesamtwirtschaftliche Lage und volkswirtschaftliche Ziele",
+              "text": "Zielbeziehungen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p39",
+              "unterthema": "VWL – Wachstum und Beschäftigung",
+              "text": "Begründung der Ziele: stetiges und angemessenes Wirtschaftswachstum, hoher Beschäftigungsstand",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p40",
+              "unterthema": "VWL – Wachstum und Beschäftigung",
+              "text": "konkrete wirtschaftspolitische Maßnahmen, z. B. aus den Bereichen Konjunktur-, Wachstums-, Beschäftigungspolitik",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p41",
+              "unterthema": "VWL – Wachstum und Beschäftigung",
+              "text": "Kennziffern zur Analyse des Arbeitsmarktes, z. B. Arbeitslosenquote, Anteil an atypischen Beschäftigungsverhältnissen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p42",
+              "unterthema": "VWL – Wachstum und Beschäftigung",
+              "text": "konjunkturelle und strukturelle Arbeitslosigkeit",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p43",
+              "unterthema": "VWL – Wachstum und Beschäftigung",
+              "text": "Verwendungsrechnung des Bruttoinlandsprodukts",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p44",
+              "unterthema": "VWL – Wachstum und Beschäftigung",
+              "text": "expansive und kontraktive Effekte",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p45",
+              "unterthema": "VWL – Wachstum und Beschäftigung",
+              "text": "grundlegende Konzepte der Wirtschaftspolitik: Nachfragetheorie, Angebotstheorie",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p46",
+              "unterthema": "VWL – Wachstum und Beschäftigung",
+              "text": "Auswirkungen und Beschränkungen von Staatsverschuldung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p47",
+              "unterthema": "VWL – Wachstum und Beschäftigung",
+              "text": "lebenswerte Umwelt, u. a. Klimaschutz",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p48",
+              "unterthema": "VWL – Einkommen und soziale Sicherung",
+              "text": "Positionen der Tarifpartner",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p49",
+              "unterthema": "VWL – Einkommen und soziale Sicherung",
+              "text": "Auswirkungen von Tarifabschlüssen auf Wachstum und Beschäftigung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p50",
+              "unterthema": "VWL – Einkommen und soziale Sicherung",
+              "text": "aktuelle und zukünftige Herausforderungen, u. a. demographischer Wandel, Wandel in der Arbeitswelt durch Digitalisierung und Automatisierung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p51",
+              "unterthema": "VWL – Einkommen und soziale Sicherung",
+              "text": "Überblick über die Zweige der gesetzlichen Sozialversicherung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p52",
+              "unterthema": "VWL – Einkommen und soziale Sicherung",
+              "text": "ausgewählte Zweige der gesetzlichen Sozialversicherung: Kranken- und Rentenversicherung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p53",
+              "unterthema": "VWL – Einkommen und soziale Sicherung",
+              "text": "Finanzierung: Steuern und Beiträge, Umlage- und Kapitaldeckungsverfahren",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p54",
+              "unterthema": "VWL – Einkommen und soziale Sicherung",
+              "text": "Ursachen für Probleme der Finanzierung auf Einnahmen- und Ausgabenseite",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p55",
+              "unterthema": "Recht – Rechtstechnische Grundlagen",
+              "text": "Systematik des Bürgerlichen Gesetzbuches",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p56",
+              "unterthema": "Recht – Rechtstechnische Grundlagen",
+              "text": "Kaufhandlung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p57",
+              "unterthema": "Recht – Rechtstechnische Grundlagen",
+              "text": "Trennungsprinzip",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p58",
+              "unterthema": "Recht – Rechtstechnische Grundlagen",
+              "text": "grundlegende juristische Arbeitstechniken: Zitierweise, Normenanalyse, Normenverknüpfung, Subsumtionstechnik, Gutachtenstil",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p59",
+              "unterthema": "Recht – Zivilrecht – Interessenausgleich bei gesetzlichen Schuldverhältnissen",
+              "text": "Herausgabeanspruch des Eigentümers",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p60",
+              "unterthema": "Recht – Zivilrecht – Interessenausgleich bei gesetzlichen Schuldverhältnissen",
+              "text": "Ansprüche bei Verfügung Nichtberechtigter im Rahmen des gutgläubigen Eigentumserwerbs",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb6-p61",
+              "unterthema": "Recht – Zivilrecht – Interessenausgleich bei gesetzlichen Schuldverhältnissen",
+              "text": "Schadensersatzanspruch aus § 823 I BGB",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "wr-tb7",
+          "titel": "Inhalte der 13. Jahrgangsstufe",
+          "punkte": [
+            {
+              "id": "wr-tb7-p62",
+              "unterthema": "Recht – Zivilrecht – Interessenausgleich beim Kauf",
+              "text": "Übersicht über mögliche Leistungsstörungen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p63",
+              "unterthema": "Recht – Zivilrecht – Interessenausgleich beim Kauf",
+              "text": "Systematik des Rechts der Leistungsstörungen: grundlegende Tatbestandsvoraussetzungen (Schuldverhältnis, Pflichtverletzung, Fristsetzung, Vertretenmüssen) und grundlegende Rechtsfolgen (Rücktritt, Schadensersatz neben und statt der Leistung)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p64",
+              "unterthema": "Recht – Zivilrecht – Interessenausgleich beim Kauf",
+              "text": "Nebenpflichtverletzung: Tatbestandsvoraussetzungen für Schadensersatz neben der Leistung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p65",
+              "unterthema": "Recht – Zivilrecht – Interessenausgleich beim Kauf",
+              "text": "verspätete Leistung: Tatbestandsvoraussetzungen und Rechtsfolgen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p66",
+              "unterthema": "Recht – Zivilrecht – Interessenausgleich beim Kauf",
+              "text": "Systematik der Definition von Mangelfreiheit: subjektive und objektive Anforderungen, Montage-, Installations- und Integrationsanforderungen, Aktualisierungspflicht, Aliud-Lieferung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p67",
+              "unterthema": "Recht – Zivilrecht – Interessenausgleich beim Kauf",
+              "text": "besondere Systematik des Gewährleistungsrechts beim Verbrauchsgüterkauf: grundlegende Tatbestandsvoraussetzungen und Rechtsfolgen (Nacherfüllung, Rücktritt bzw. Vertragsbeendigung, Minderung, Schadensersatz neben und statt der Leistung) im Überblick",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p68",
+              "unterthema": "Recht – Zivilrecht – Interessenausgleich beim Kauf",
+              "text": "ausgewählte Regelungen zum Verbraucherschutz: Verbrauchsgüterkauf (Beweislastumkehr, Gefahrübergang beim Versendungskauf, Sonderregelungen bei der Fristsetzung), Widerrufsrecht bei Fernabsatzverträgen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p69",
+              "unterthema": "Recht – Strafrecht",
+              "text": "grundsätzlicher Aufbau einer Straftat: objektive und subjektive Tatbestandsmäßigkeit, Rechtswidrigkeit, Schuld",
+              "seitenangabe": null,
+              "status": "offen",
+              "material": [
+                {
+                  "pfad": "/Users/martinblizniak/Desktop/01 Schule & Abi/lernplaner/Checklisten/WR 13 Strafrecht(paragraphen).pdf",
+                  "beschreibung": "WR 13 Strafrecht – Zusammenfassung mit Gesetzestexten & Übungsfällen"
+                }
+              ]
+            },
+            {
+              "id": "wr-tb7-p70",
+              "unterthema": "Recht – Strafrecht",
+              "text": "Überblick über Strafzwecktheorien",
+              "seitenangabe": null,
+              "status": "offen",
+              "material": [
+                {
+                  "pfad": "/Users/martinblizniak/Desktop/01 Schule & Abi/lernplaner/Checklisten/WR 13 Strafrecht(paragraphen).pdf",
+                  "beschreibung": "WR 13 Strafrecht – Zusammenfassung mit Gesetzestexten & Übungsfällen"
+                }
+              ]
+            },
+            {
+              "id": "wr-tb7-p71",
+              "unterthema": "Recht – Strafrecht",
+              "text": "Grundsätze der Strafzumessung",
+              "seitenangabe": null,
+              "status": "offen",
+              "material": [
+                {
+                  "pfad": "/Users/martinblizniak/Desktop/01 Schule & Abi/lernplaner/Checklisten/WR 13 Strafrecht(paragraphen).pdf",
+                  "beschreibung": "WR 13 Strafrecht – Zusammenfassung mit Gesetzestexten & Übungsfällen"
+                }
+              ]
+            },
+            {
+              "id": "wr-tb7-p72",
+              "unterthema": "VWL – Geld und Preisniveau",
+              "text": "Messung und Begründung des Ziels Preisniveaustabilität",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p73",
+              "unterthema": "VWL – Geld und Preisniveau",
+              "text": "Funktionsweise aktueller geldpolitischer Maßnahmen: Zins- und Geldmengensteuerung, Transmissionsmechanismus",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p74",
+              "unterthema": "VWL – Geld und Preisniveau",
+              "text": "Wirkungsgrenzen geldpolitischer Maßnahmen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p75",
+              "unterthema": "VWL – Geld und Preisniveau",
+              "text": "monetäre und realwirtschaftliche Größen zur Beurteilung der Preisentwicklung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p76",
+              "unterthema": "VWL – Geld und Preisniveau",
+              "text": "EZB: Mandat, Unabhängigkeit",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p77",
+              "unterthema": "VWL – Außenhandel und Währung",
+              "text": "Leistungsbilanz",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p78",
+              "unterthema": "VWL – Außenhandel und Währung",
+              "text": "Begründung des Ziels eines außenwirtschaftlichen Gleichgewichts",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p79",
+              "unterthema": "VWL – Außenhandel und Währung",
+              "text": "mögliche Probleme außenwirtschaftlicher Ungleichgewichte, u. a. Unterbeschäftigung, Verschuldung, importierte Inflation",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p80",
+              "unterthema": "VWL – Außenhandel und Währung",
+              "text": "Wechselkursbildung im Marktmodell",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p81",
+              "unterthema": "VWL – Außenhandel und Währung",
+              "text": "Ursachen und Folgen von Wechselkursschwankungen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "wr-tb7-p82",
+              "unterthema": "VWL – Außenhandel und Währung",
+              "text": "aktuelle Beispiele außenhandels- und währungspolitischer Maßnahmen",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deutsch",
+      "name": "Deutsch",
+      "pruefungsart": "schriftlich",
+      "pruefungsdatum": "2027-04-27",
+      "gewicht": 3,
+      "themenbereiche": [
+        {
+          "id": "deutsch-tb1",
+          "titel": "Themenfelder",
+          "punkte": [
+            {
+              "id": "deutsch-tb1-p1",
+              "unterthema": "Literatur um 1800",
+              "text": "Spiegelung kultur- und geistesgeschichtlicher Entwicklungen in der Literatur",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb1-p2",
+              "unterthema": "Literatur um 1800",
+              "text": "Literaturgeschichtliche Entwicklungen der Zeit unter besonderer Berücksichtigung der Romantik",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb1-p3",
+              "unterthema": "Literatur um 1800",
+              "text": "Zentrale Themen und Motive der Romantik, exemplarisch auch deren Verarbeitung in Texten des 20./21. Jahrhunderts",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb1-p4",
+              "unterthema": "Sprache in politisch-gesellschaftlichen Verwendungszusammenhängen",
+              "text": "politisch-gesellschaftliche Kommunikation zwischen Verständigung und Strategie",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb1-p5",
+              "unterthema": "Sprache in politisch-gesellschaftlichen Verwendungszusammenhängen",
+              "text": "sprachliche Merkmale politisch-gesellschaftlicher Kommunikation",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb1-p6",
+              "unterthema": "Sprache in politisch-gesellschaftlichen Verwendungszusammenhängen",
+              "text": "schriftlicher und mündlicher Sprachgebrauch politisch-gesellschaftlicher Kommunikation in unterschiedlichen Medien",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "deutsch-tb2",
+          "titel": "Allgemeine Kompetenzen",
+          "punkte": [
+            {
+              "id": "deutsch-tb2-p7",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Operatoren",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb2-p8",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Regeln des Zitierens & indirekter Rede",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb2-p9",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Nutzung des Wörterbuchs",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb2-p10",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Begriffsbestimmung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb2-p11",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Analyse von Aufgabenstellungen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb2-p12",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Technik der Aufgabenauswahl",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb2-p13",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Methoden der Stoffsammlung & -strukturierung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb2-p14",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Überarbeitung eigener Texte",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb2-p15",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Schreibkompetenz; Hinführung zu einem Thema in der Einleitung; Ausformulierung der analysierten und interpretierten Aspekte; Ausführliche Ausformulierung der Deutungshypothese / Argumente; Fazit, Schluss",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "deutsch-tb3",
+          "titel": "Vorbereitung für eventuelle mündliche Nachprüfungen",
+          "punkte": [
+            {
+              "id": "deutsch-tb3-p16",
+              "unterthema": null,
+              "text": "Referieren",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "deutsch-tb4",
+          "titel": "Weitere Themen und Inhalte",
+          "punkte": [
+            {
+              "id": "deutsch-tb4-p17",
+              "unterthema": "Lektüren",
+              "text": "Kleist: „Der zerbrochene Krug“",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb4-p18",
+              "unterthema": "Lektüren",
+              "text": "Jenny Erpenbeck: „Heimsuchung“",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb4-p19",
+              "unterthema": "Lektüren",
+              "text": "Mindestens fünf weitere Lektüren von der Lektüreliste (frei wählbar)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb4-p20",
+              "unterthema": "Literaturepochen",
+              "text": "Grundwissen; Aufklärung; Empfindsamkeit; Sturm und Drang; Barock",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb4-p21",
+              "unterthema": "Literaturepochen",
+              "text": "Weimarer Klassik",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb4-p22",
+              "unterthema": "Literaturepochen",
+              "text": "Romantik",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb4-p23",
+              "unterthema": "Literaturepochen",
+              "text": "Realistische Strömungen (Vormärz/Junges Deutschland, Biedermeier, Poetischer bzw. Bürgerlicher Realismus, Naturalismus)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb4-p24",
+              "unterthema": "Literaturepochen",
+              "text": "Von der Jahrhundertwende (um 1900) bis Expressionismus (Décadence/Fin de Siècle, Symbolismus/Ästhetizismus, Expressionismus)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb4-p25",
+              "unterthema": "Literaturepochen",
+              "text": "Literatur der Weimarer Republik (Dadaismus, Neue Sachlichkeit)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb4-p26",
+              "unterthema": "Literaturepochen",
+              "text": "Literatur zwischen 1933 und 1945 (Innere Emigration, Exilliteratur)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb4-p27",
+              "unterthema": "Literaturepochen",
+              "text": "Literatur von 1945 bis 1989 (Kahlschlag- und Trümmerliteratur, hermetische Lyrik, Gruppe 47, Literatur in der BRD, Österreich und Schweiz, Neue Subjektivität, Literatur in der DDR)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb4-p28",
+              "unterthema": "Literaturepochen",
+              "text": "Literatur der Gegenwart (seit 1989) - Vielfalt der Stile – u.a. Wendezeit 89/90, Popliteratur",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb4-p29",
+              "unterthema": "Literaturepochen",
+              "text": "Verständnis für die Problematik der Einteilung und Benennung von Literaturepochen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb4-p30",
+              "unterthema": "Themen für eventuelle mündliche Nachprüfungen",
+              "text": "Alle Inhalte und möglichst viele Lektüren",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "deutsch-tb5",
+          "titel": "Literarische Texte",
+          "punkte": [
+            {
+              "id": "deutsch-tb5-p31",
+              "unterthema": "Aufbau",
+              "text": "Schreibplan",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb5-p32",
+              "unterthema": "Aufbau",
+              "text": "Einleitung (inklusive Deutungshypothese)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb5-p33",
+              "unterthema": "Aufbau",
+              "text": "Hauptteil; beide Teilaufgaben; Ausführung der Deutungshypothese/Verstehenshypothese zum Text (nach dem Analyseteil/bzw. integriert)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb5-p34",
+              "unterthema": "Aufbau",
+              "text": "Schluss",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "deutsch-tb6",
+          "titel": "Analyse & Interpretation – Teilaufgabe 1",
+          "punkte": [
+            {
+              "id": "deutsch-tb6-p35",
+              "unterthema": "Lyrik",
+              "text": "Inhaltsangabe",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb6-p36",
+              "unterthema": "Lyrik",
+              "text": "Formale Analyse; Sprecher im Gedicht/lyrisches Ich; Gedichtformen; Vers; Strophe und Strophenformen; Enjambements/Zeilenstil; Optik; Refrain/Rahmen; Reim; Metrum und Rhythmus; Kadenzen; Klang",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb6-p37",
+              "unterthema": "Lyrik",
+              "text": "Sprachliche Analyse; Syntax; Wortwahl & Sprachebene; Stilmittel/rhetorische Figuren; Tempus; Genera Verbi (Aktiv/Passiv)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb6-p38",
+              "unterthema": "Lyrik",
+              "text": "Interpretation formaler & sprachlicher Aspekte",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb6-p39",
+              "unterthema": "Drama",
+              "text": "Inhaltsangabe",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb6-p40",
+              "unterthema": "Drama",
+              "text": "Charakterisierung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb6-p41",
+              "unterthema": "Drama",
+              "text": "Gesprächsverhalten; Gesprächsstrategien; Argumentationsstruktur; Rollenzuweisung; Rollenkonflikte; Motive",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb6-p42",
+              "unterthema": "Drama",
+              "text": "Dramaturgische Analyse; Figurenrede (Dialog, Monolog, Verhältnis der Redeanteile, Regieanweisungen)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb6-p43",
+              "unterthema": "Drama",
+              "text": "Sprachliche Analyse; Syntax (Parataxen, Hypotaxen, Imperative, Parallelismen, Ellipsen, Satzabbrüche, Parenthesen, Stichomythie, Antilabe, Sentenzen); Wortwahl & Sprachebene (Wortfelder/Schlüsselbegriffe, expressive Bildlichkeit, Rückschlüsse auf Herkunft/Stand); Sonstige Stilmittel; Modus: z.B. Konjunktiv und Indikativ",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb6-p44",
+              "unterthema": "Drama",
+              "text": "Interpretation dramaturgischer & sprachlicher Aspekte",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb6-p45",
+              "unterthema": "Drama",
+              "text": "Einordung des Textausschnittes im Gesamtwerk",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb6-p46",
+              "unterthema": "Epik",
+              "text": "Inhaltsangabe",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb6-p47",
+              "unterthema": "Epik",
+              "text": "Erzählerische Analyse; Erzählstrategien (Erzählform, Erzählverhalten/-perspektive, Formen der Darbietung, Erzählhaltung, Realitätsebenen); Zeitliche Gestaltung (Zeitdehnung, Zeitraffung, Rückblende, Vorausdeutung, Erzählzeit vs. erzählte Zeit); Raumgestaltung (Natur vs. Gebäude/Stadt, Ortswechsel, Hell vs. Dunkel usw.); Personengestaltung (Beschreibung, Charakteristik evtl. Figurenkonstellation usw.)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb6-p48",
+              "unterthema": "Epik",
+              "text": "Sprachliche Analyse; Syntax; Wortwahl & Sprachebene; Stilmittel/rhetorische Figuren",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb6-p49",
+              "unterthema": "Epik",
+              "text": "Interpretation erzählerischer & sprachlicher Aspekte",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "deutsch-tb7",
+          "titel": "Zusatzaufträge – Teilaufgabe 2",
+          "punkte": [
+            {
+              "id": "deutsch-tb7-p50",
+              "unterthema": "Aufgabentypen",
+              "text": "Vergleich mit Lektüre",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb7-p51",
+              "unterthema": "Aufgabentypen",
+              "text": "Vergleich mit Zweittext",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb7-p52",
+              "unterthema": "Aufgabentypen",
+              "text": "Motivvergleich; Anhand eines Zweittextes; Anhand der Pflichtlektüre; Anhand eines selbstgewählten Textes",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb7-p53",
+              "unterthema": "Aufgabentypen",
+              "text": "Diskussion einer poetologischen Frage (anhand eines Zusatztextes)",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "deutsch-tb8",
+          "titel": "Pragmatische Texte",
+          "punkte": [
+            {
+              "id": "deutsch-tb8-p54",
+              "unterthema": "Domänenspezifik",
+              "text": "Literatur",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb8-p55",
+              "unterthema": "Domänenspezifik",
+              "text": "Sprache",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb8-p56",
+              "unterthema": "Domänenspezifik",
+              "text": "Medien",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "deutsch-tb9",
+          "titel": "Materialgestütztes Informieren",
+          "punkte": [
+            {
+              "id": "deutsch-tb9-p57",
+              "unterthema": "Allgemeines",
+              "text": "Kennenlernen dieses Aufgabentyps",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb9-p58",
+              "unterthema": "Formate und Vorgehensweisen",
+              "text": "Zieltextformate; Flyer; Programmheft; Projektzeitung; …",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb9-p59",
+              "unterthema": "Formate und Vorgehensweisen",
+              "text": "Materialien sichten und nutzen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb9-p60",
+              "unterthema": "Formate und Vorgehensweisen",
+              "text": "Textgestaltung anhand von gefordertem Zieltext, Situationsorientierung & Adressatenbezügen",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "deutsch-tb10",
+          "titel": "Erörterung eines pragmatischen Textes",
+          "punkte": [
+            {
+              "id": "deutsch-tb10-p61",
+              "unterthema": "Allgemeines",
+              "text": "Kennenlernen dieses Aufgabentyps",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p62",
+              "unterthema": "Aufbau",
+              "text": "Gliederung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p63",
+              "unterthema": "Aufbau",
+              "text": "Einleitung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p64",
+              "unterthema": "Aufbau",
+              "text": "Hauptteil = beide Teilaufgaben",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p65",
+              "unterthema": "Aufbau",
+              "text": "Schluss",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p66",
+              "unterthema": "Analyse eines pragmatischen Textes – Teilaufgabe 1",
+              "text": "Intention",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p67",
+              "unterthema": "Analyse eines pragmatischen Textes – Teilaufgabe 1",
+              "text": "Argumentationsstruktur",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p68",
+              "unterthema": "Analyse eines pragmatischen Textes – Teilaufgabe 1",
+              "text": "Wesentliche Argumente",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p69",
+              "unterthema": "Analyse eines pragmatischen Textes – Teilaufgabe 1",
+              "text": "Position des Autors / der Autorin",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p70",
+              "unterthema": "Analyse eines pragmatischen Textes – Teilaufgabe 1",
+              "text": "Textsortenmerkmale & Sprachanalyse (Rückschluss: Textsorte/Intention/Zielgruppe)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p71",
+              "unterthema": "Argumentative Auseinandersetzung – Teilaufgabe 2",
+              "text": "Unterscheidung verschiedener Erörterungstypen (dialektisch/linear)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p72",
+              "unterthema": "Argumentative Auseinandersetzung – Teilaufgabe 2",
+              "text": "Unterscheidung verschiedener Gliederungsmöglichkeiten (positionsbezogener/antithetischer/aspektorientierter Aufbau)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p73",
+              "unterthema": "Argumentative Auseinandersetzung – Teilaufgabe 2",
+              "text": "Argumentationsstruktur (Behauptung, Begründung, Beispiel, Rückführung)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p74",
+              "unterthema": "Argumentative Auseinandersetzung – Teilaufgabe 2",
+              "text": "Verfassen von Argumenten",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p75",
+              "unterthema": "Argumentative Auseinandersetzung – Teilaufgabe 2",
+              "text": "Reflexion vorliegender Argumente",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "deutsch-tb10-p76",
+              "unterthema": "Argumentative Auseinandersetzung – Teilaufgabe 2",
+              "text": "Begründete Positionierung",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "englisch",
+      "name": "Englisch",
+      "pruefungsart": "schriftlich",
+      "pruefungsdatum": "2027-04-30",
+      "gewicht": 3,
+      "themenbereiche": [
+        {
+          "id": "englisch-tb1",
+          "titel": "Themenfelder",
+          "punkte": [
+            {
+              "id": "englisch-tb1-p1",
+              "unterthema": "The individual and society",
+              "text": "Questions of identity: ambitions and obstacles, conformity vs. individualism",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb1-p2",
+              "unterthema": "The individual and society",
+              "text": "Chances and challenges for society: ethnic, cultural and social diversity, gender issues",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb1-p3",
+              "unterthema": "Politics, culture, society – between tradition and change (Bezugskultur: USA)",
+              "text": "From past to present: American ideals and realities – freedom, equality and the pursuit of happiness",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb1-p4",
+              "unterthema": "Politics, culture, society – between tradition and change (Bezugskultur: USA)",
+              "text": "Current issues: questions of identity, political, cultural and social developments",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb1-p5",
+              "unterthema": "Politics, culture, society – between tradition and change (Bezugskultur: Vereinigtes Königreich)",
+              "text": "From past to present: the Elizabethan Age, the British Empire, postcolonial Britain",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb1-p6",
+              "unterthema": "Politics, culture, society – between tradition and change (Bezugskultur: Vereinigtes Königreich)",
+              "text": "Current issues: questions of identity, political, cultural and social developments",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb1-p7",
+              "unterthema": "Science and technology",
+              "text": "Scientific and technological progress and its impact on society",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb1-p8",
+              "unterthema": "Science and technology",
+              "text": "Visions of the future: utopia vs. dystopia",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "englisch-tb2",
+          "titel": "Weitere Themen und Inhalte",
+          "punkte": [
+            {
+              "id": "englisch-tb2-p9",
+              "unterthema": "Lektüren",
+              "text": "Jeannette Walls: „Half Broke Horses“ (Ganzschrift)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p10",
+              "unterthema": "Lektüren",
+              "text": "Lorraine Hansberry: „A Raisin in the Sun“ (Ganzschrift)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p11",
+              "unterthema": "Lektüren",
+              "text": "Shakespeare: „Romeo and Juliet“ (in Auszügen)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p12",
+              "unterthema": "Lektüren",
+              "text": "Khaled Hosseini: „Kite Runner“ (in Auszügen)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p13",
+              "unterthema": "Lektüren",
+              "text": "Short stories",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p14",
+              "unterthema": "Themen für eventuelle mündliche Nachprüfungen: Lehrplaninhalte und Lektüren in Absprache mit Prüfungsschule",
+              "text": "Irland: vertiefende Einblicke in Geographie, Geschichte, Gesellschaft und Politik, auch unter Berücksichtigung der Troubles sowie des Brexit, und zukünftige Perspektiven",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p15",
+              "unterthema": "Themen für eventuelle mündliche Nachprüfungen: Lehrplaninhalte und Lektüren in Absprache mit Prüfungsschule",
+              "text": "ein anglophones afrikanisches oder asiatisches Land: vertiefende Einblicke in Geographie, Gesellschaft und Politik; zukünftige Perspektiven",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p16",
+              "unterthema": "Themen für eventuelle mündliche Nachprüfungen: Lehrplaninhalte und Lektüren in Absprache mit Prüfungsschule",
+              "text": "Einblicke in das kulturelle Leben (z. B. Theater, Film, Musik, Kunst, Architektur; popular culture) im UK und in den USA: einige wichtige Institutionen, Vertreter und Stilrichtungen, auch unter Berücksichtigung der Wechselwirkungen zwischen Gesellschaft, Kultur und Wirtschaft (z. B. Kulturpolitik, Kunst und Kommerz, Sponsoring)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p17",
+              "unterthema": "Die verbleibenden Themen sind selbstständig und/oder im Peer-to-Peer zu erarbeiten",
+              "text": "Wissenschaft, Technologie und Umwelt (z. B. nachhaltige Energiepolitik), auch unter ethischen Aspekten",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p18",
+              "unterthema": "Die verbleibenden Themen sind selbstständig und/oder im Peer-to-Peer zu erarbeiten",
+              "text": "Zusammenleben ethnischer Gruppen im UK und in Nordamerika: Einwanderung und ihre historischen Hintergründe (v. a. British Empire, Commonwealth, American Dream), Leben in einer multikulturellen Gesellschaft (v. a. Black Britain, Hispanics in den USA, kanadisches Mosaik)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p19",
+              "unterthema": "Die verbleibenden Themen sind selbstständig und/oder im Peer-to-Peer zu erarbeiten",
+              "text": "politische Systeme im UK und in den USA; wichtige historische Grundlagen (v. a. Magna Carta, Bill of Rights; Declaration of Independence und Constitution)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p20",
+              "unterthema": "Die verbleibenden Themen sind selbstständig und/oder im Peer-to-Peer zu erarbeiten",
+              "text": "internationale politische Beziehungen: v. a. USA – UK – EU/Deutschland, globale Rolle der USA; UK/USA in supranationalen Organisationen; Entstehung und Lösung von Konflikten in einer globalisierten Welt; Brexit",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p21",
+              "unterthema": "Die verbleibenden Themen sind selbstständig und/oder im Peer-to-Peer zu erarbeiten",
+              "text": "regionale und soziale Identitäten im UK und in den USA, education, social classes, devolution",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p22",
+              "unterthema": "Die verbleibenden Themen sind selbstständig und/oder im Peer-to-Peer zu erarbeiten",
+              "text": "Religion, Werte und Normen; gesellschaftliches Engagement (volunteering, charity)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p23",
+              "unterthema": "Die verbleibenden Themen sind selbstständig und/oder im Peer-to-Peer zu erarbeiten",
+              "text": "Medien in der Informationsgesellschaft: Mediennutzung, Medienlandschaft, media literacy",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p24",
+              "unterthema": "Die verbleibenden Themen sind selbstständig und/oder im Peer-to-Peer zu erarbeiten",
+              "text": "aktuelle Ereignisse und Entwicklungen, z. B. in Gesellschaft, Politik und digitaler Welt",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb2-p25",
+              "unterthema": "Die verbleibenden Themen sind selbstständig und/oder im Peer-to-Peer zu erarbeiten",
+              "text": "Shakespeare: Theater und Gesellschaft im Elisabethanischen Zeitalter; Shakespeare heute",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "englisch-tb3",
+          "titel": "Allgemeine Kompetenzen",
+          "punkte": [
+            {
+              "id": "englisch-tb3-p26",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Operatoren",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb3-p27",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Quellenarbeit (Bilder, Fotografien, Grafiken, Statistiken, Diagramme, Hypertexte)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb3-p28",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Nutzung von Wörterbüchern",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb3-p29",
+              "unterthema": "Vorbereitung für eventuelle mündliche Nachprüfung",
+              "text": "Referieren",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "englisch-tb4",
+          "titel": "Schreiben",
+          "punkte": [
+            {
+              "id": "englisch-tb4-p30",
+              "unterthema": "Literarische Texte – Textverständnis",
+              "text": "Questions on the text",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb4-p31",
+              "unterthema": "Literarische Texte – Textanalyse",
+              "text": "Narrative techniques (Erkennen und interpretieren); Erzählperspektive; Erzähltechniken; Tone; Language; Setting; Stylistic devices",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb4-p32",
+              "unterthema": "Sachtexte – Textverständnis",
+              "text": "Questions on the text",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb4-p33",
+              "unterthema": "Sachtexte – Textanalyse",
+              "text": "Line of argumentation",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb4-p34",
+              "unterthema": "Sachtexte – Textanalyse",
+              "text": "Stylistic devices (Erkennen und interpretieren)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb4-p35",
+              "unterthema": "Textproduktionen",
+              "text": "Cartoon Analyse",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb4-p36",
+              "unterthema": "Textproduktionen",
+              "text": "Comment",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb4-p37",
+              "unterthema": "Textproduktionen",
+              "text": "Argumentative essay",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb4-p38",
+              "unterthema": "Textproduktionen",
+              "text": "Letter to the editor",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb4-p39",
+              "unterthema": "Textproduktionen",
+              "text": "Speech",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb4-p40",
+              "unterthema": "Textproduktionen",
+              "text": "Blog entry",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb4-p41",
+              "unterthema": "Textproduktionen",
+              "text": "Diary",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb4-p42",
+              "unterthema": "Textproduktionen",
+              "text": "Article",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "englisch-tb5",
+          "titel": "Sprachmittlung",
+          "punkte": [
+            {
+              "id": "englisch-tb5-p43",
+              "unterthema": null,
+              "text": "Aufbau & Herangehensweise",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb5-p44",
+              "unterthema": null,
+              "text": "Zieltextformate",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "englisch-tb6",
+          "titel": "Hörverstehen",
+          "punkte": [
+            {
+              "id": "englisch-tb6-p45",
+              "unterthema": null,
+              "text": "Textgrundlagen; Reportagen, Berichte, Nachrichtensendungen; Reden, Vorträge, Vorlesungen; Gespräche & Diskussionen; Hörbücher, Hörspiele; Kurz- oder Minigeschichten; Podcasts; Interviews; …",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb6-p46",
+              "unterthema": null,
+              "text": "Aufgabenformen; Multiple Matching; Multiple Choice; Fragen; Satzergänzung; Ergänzung von Tabellen; …",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "englisch-tb6-p47",
+              "unterthema": null,
+              "text": "Aufbau & Herangehensweise",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathe",
+      "name": "Mathematik",
+      "pruefungsart": "schriftlich",
+      "pruefungsdatum": "2027-05-05",
+      "gewicht": 3,
+      "themenbereiche": [
+        {
+          "id": "mathe-tb1",
+          "titel": "Allgemeine Kompetenzen",
+          "punkte": [
+            {
+              "id": "mathe-tb1-p1",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Operatoren",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb1-p2",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Nutzung des Taschenrechners",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb1-p3",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Nutzung des Tafelwerks",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "mathe-tb2",
+          "titel": "Vorbereitung für eventuelle mündliche Nachprüfung",
+          "punkte": [
+            {
+              "id": "mathe-tb2-p4",
+              "unterthema": null,
+              "text": "Referieren",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "mathe-tb3",
+          "titel": "Analysis",
+          "punkte": [
+            {
+              "id": "mathe-tb3-p5",
+              "unterthema": "Grundwissen",
+              "text": "Lineare Gleichungen und Gleichungssysteme",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p6",
+              "unterthema": "Grundwissen",
+              "text": "Quadratische Gleichungen (Mitternachtsformel)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p7",
+              "unterthema": "Grundwissen",
+              "text": "Lineare und quadratische Ungleichungen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p8",
+              "unterthema": "Grundwissen",
+              "text": "Potenz- und Logarithmengesetze",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p9",
+              "unterthema": "Grundwissen",
+              "text": "(Exponential- und Logarithmusgleichungen)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p10",
+              "unterthema": "Arten von Funktionen (kennen, ableiten, untersuchen können)",
+              "text": "Ganzrationale Funktionen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p11",
+              "unterthema": "Arten von Funktionen (kennen, ableiten, untersuchen können)",
+              "text": "Gebrochen-rationale Funktionen (inkl. damit verknüpfte Funktionen)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p12",
+              "unterthema": "Arten von Funktionen (kennen, ableiten, untersuchen können)",
+              "text": "Sinus- und Kosinusfunktion (inkl. damit verknüpfte Funktionen)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p13",
+              "unterthema": "Arten von Funktionen (kennen, ableiten, untersuchen können)",
+              "text": "Natürliche Exponentialfunktion (inkl. damit verknüpfte Funktionen & Modellieren von Wachstums- und Abklingvorgängen)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p14",
+              "unterthema": "Arten von Funktionen (kennen, ableiten, untersuchen können)",
+              "text": "Natürliche Logarithmusfunktion (inkl. damit verknüpfte Funktionen)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p15",
+              "unterthema": "Arten von Funktionen (kennen, ableiten, untersuchen können)",
+              "text": "Wurzelfunktion (inkl. damit verknüpfte Funktionen)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p16",
+              "unterthema": "Arten von Funktionen (kennen, ableiten, untersuchen können)",
+              "text": "Umkehrfunktion",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p17",
+              "unterthema": "Arten von Funktionen (kennen, ableiten, untersuchen können)",
+              "text": "Potenzfunktionen mit rationalen Exponenten",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p18",
+              "unterthema": "Arten von Funktionen (kennen, ableiten, untersuchen können)",
+              "text": "Funktionenscharen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p19",
+              "unterthema": "Arten von Funktionen (kennen, ableiten, untersuchen können)",
+              "text": "Stammfunktionen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p20",
+              "unterthema": "Arten von Funktionen (kennen, ableiten, untersuchen können)",
+              "text": "Verkettung von Funktionen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p21",
+              "unterthema": "Funktionen untersuchen",
+              "text": "Definitionsmenge",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p22",
+              "unterthema": "Funktionen untersuchen",
+              "text": "Nullstellen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p23",
+              "unterthema": "Funktionen untersuchen",
+              "text": "Symmetrie von Funktionsgraphen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p24",
+              "unterthema": "Funktionen untersuchen",
+              "text": "Schnittpunkte mit den Koordinatenachsen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p25",
+              "unterthema": "Funktionen untersuchen",
+              "text": "Zusammenhang von Funktionsterm und Graph",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p26",
+              "unterthema": "Funktionen untersuchen",
+              "text": "Schnittpunkte von Graphen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p27",
+              "unterthema": "Funktionen untersuchen",
+              "text": "Grenzwerte von Funktionen / Limes",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p28",
+              "unterthema": "Funktionen untersuchen",
+              "text": "(Verhalten für x -> +∞ und x -> -∞, bei gebrochen-rationalen Funktionen auch Verhalten in der Umgebung von Polstellen)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p29",
+              "unterthema": "Funktionen untersuchen",
+              "text": "Ggf. Asymptoten",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p30",
+              "unterthema": "Funktionen untersuchen",
+              "text": "Verschieben, Strecken und Spiegeln von Funktionsgraphen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p31",
+              "unterthema": "Funktionen untersuchen",
+              "text": "Stetigkeit",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p32",
+              "unterthema": "Funktionen untersuchen",
+              "text": "Monotonie & Extremstellen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p33",
+              "unterthema": "Funktionen untersuchen",
+              "text": "Krümmung & Wendepunkte",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p34",
+              "unterthema": "Differenzieren (Ableiten)",
+              "text": "Differenzenquotient & Differentialquotient",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p35",
+              "unterthema": "Differenzieren (Ableiten)",
+              "text": "Differenzierbarkeit",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p36",
+              "unterthema": "Differenzieren (Ableiten)",
+              "text": "Ableitungsfunktion",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p37",
+              "unterthema": "Differenzieren (Ableiten)",
+              "text": "Ableitungsregeln; Konstantenregel; Potenzregel; Faktorregel; Summenregel; Produktregel; Quotientenregel; Kettenregel; Sonderregelungen für Sinus-, Kosinus-, e-, ln-Funktion",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p38",
+              "unterthema": "Differenzieren (Ableiten)",
+              "text": "Tangentengleichung und Steigungswinkel",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p39",
+              "unterthema": "Differenzieren (Ableiten)",
+              "text": "Anwendungen der Differentialrechnung; Erste Ableitung und Monotonie; Extremstellen, Extrempunkte; Zweite Ableitung und Krümmung; Wendepunkte; (Newton-Verfahren)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p40",
+              "unterthema": "Integrieren",
+              "text": "Das bestimmte Integral als Flächenbilanz",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p41",
+              "unterthema": "Integrieren",
+              "text": "Integralfunktion",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p42",
+              "unterthema": "Integrieren",
+              "text": "Hauptsatz der Differential- und Integralrechnung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p43",
+              "unterthema": "Integrieren",
+              "text": "Stammfunktionen und Integrale",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p44",
+              "unterthema": "Integrieren",
+              "text": "Flächeninhaltsberechnungen mit dem Integral",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p45",
+              "unterthema": "Integrieren",
+              "text": "Uneigentliche Integrale",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p46",
+              "unterthema": "Integrieren",
+              "text": "Integral als Gesamtänderung einer Größe",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p47",
+              "unterthema": "Integrieren",
+              "text": "Volumen von Rotationskörpern",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p48",
+              "unterthema": "Anwendungen der Differential- und Integralrechnung",
+              "text": "Untersuchung verknüpfter Funktionen, Parameter",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p49",
+              "unterthema": "Anwendungen der Differential- und Integralrechnung",
+              "text": "Funktionsbestimmungen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p50",
+              "unterthema": "Anwendungen der Differential- und Integralrechnung",
+              "text": "Extremwertprobleme",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb3-p51",
+              "unterthema": "Anwendungen der Differential- und Integralrechnung",
+              "text": "Differential- und Integralrechnung in Sachzusammenhängen („Sachaufgaben“)",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "mathe-tb4",
+          "titel": "Stochastik",
+          "punkte": [
+            {
+              "id": "mathe-tb4-p52",
+              "unterthema": "Grundwissen",
+              "text": "Anzahl der Möglichkeiten, etwas auszuwählen oder anzuordnen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p53",
+              "unterthema": "Grundwissen",
+              "text": "Baumdiagramm und Pfadregeln",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p54",
+              "unterthema": "Grundwissen",
+              "text": "Vierfeldertafel",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p55",
+              "unterthema": "Grundwissen",
+              "text": "Additionssatz für Wahrscheinlichkeiten",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p56",
+              "unterthema": "Grundwissen",
+              "text": "Bedingte Wahrscheinlichkeit",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p57",
+              "unterthema": "Grundwissen",
+              "text": "Stochastische Unabhängigkeit",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p58",
+              "unterthema": "Zufallsgrößen und Binomialverteilung",
+              "text": "Axiomatische Definition von Wahrscheinlichkeit",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p59",
+              "unterthema": "Zufallsgrößen und Binomialverteilung",
+              "text": "Zufallsgrößen und deren Wahrscheinlichkeitsverteilung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p60",
+              "unterthema": "Zufallsgrößen und Binomialverteilung",
+              "text": "Erwartungswert und Varianz einer Zufallsgröße",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p61",
+              "unterthema": "Zufallsgrößen und Binomialverteilung",
+              "text": "Ziehen aus einer Urne mit und ohne Beachtung der Reihenfolge",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p62",
+              "unterthema": "Zufallsgrößen und Binomialverteilung",
+              "text": "Bernoulli-Experimente und Bernoulli-Ketten",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p63",
+              "unterthema": "Zufallsgrößen und Binomialverteilung",
+              "text": "Binomialverteilung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p64",
+              "unterthema": "Zufallsgrößen und Binomialverteilung",
+              "text": "Modellieren mithilfe der Binomialverteilung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p65",
+              "unterthema": "Zufallsgrößen und Binomialverteilung",
+              "text": "Erwartungswert und Varianz der Binomialverteilung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p66",
+              "unterthema": "Beurteilende Statistik",
+              "text": "Einseitiger Hypothesentest",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p67",
+              "unterthema": "Beurteilende Statistik",
+              "text": "Fehler erster und zweiter Art",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p68",
+              "unterthema": "Beurteilende Statistik",
+              "text": "Konstruktion eines einseitigen Signifikanztests",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p69",
+              "unterthema": "Normalverteilung",
+              "text": "Diskrete und stetige Zufallsgrößen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p70",
+              "unterthema": "Normalverteilung",
+              "text": "Dichtefunktion",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p71",
+              "unterthema": "Normalverteilung",
+              "text": "Kumulative Verteilungsfunktion",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p72",
+              "unterthema": "Normalverteilung",
+              "text": "Analysis der Gauß´schen Glockenfunktion",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p73",
+              "unterthema": "Normalverteilung",
+              "text": "Normalverteilung",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb4-p74",
+              "unterthema": "Normalverteilung",
+              "text": "Sigma-Regeln",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "mathe-tb5",
+          "titel": "Geometrie",
+          "punkte": [
+            {
+              "id": "mathe-tb5-p75",
+              "unterthema": "Grundwissen",
+              "text": "Fläche und Umfang (Dreieck, Parallelogramm, Raute, Trapez, Kreis etc.)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p76",
+              "unterthema": "Grundwissen",
+              "text": "Volumen und Oberfläche (Prisma, Zylinder, Kegel, Pyramide, Kugel etc.)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p77",
+              "unterthema": "Grundwissen",
+              "text": "Pythagoras, Sinus, Kosinus und Tangens im rechtwinkligen Dreieck",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p78",
+              "unterthema": "Grundlagen der Koordinatengeometrie im Raum",
+              "text": "Das dreidimensionale Koordinatensystem",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p79",
+              "unterthema": "Grundlagen der Koordinatengeometrie im Raum",
+              "text": "Punkte und Vektoren im Koordinatensystem",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p80",
+              "unterthema": "Grundlagen der Koordinatengeometrie im Raum",
+              "text": "Beträge von Vektoren; Länge einer Strecke",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p81",
+              "unterthema": "Grundlagen der Koordinatengeometrie im Raum",
+              "text": "Addition und Subtraktion von Vektoren",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p82",
+              "unterthema": "Grundlagen der Koordinatengeometrie im Raum",
+              "text": "Multiplikation eines Vektors mit einer Zahl",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p83",
+              "unterthema": "Grundlagen der Koordinatengeometrie im Raum",
+              "text": "Mittelpunkt einer Strecke",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p84",
+              "unterthema": "Grundlagen der Koordinatengeometrie im Raum",
+              "text": "Skalarprodukt; Winkelberechnungen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p85",
+              "unterthema": "Grundlagen der Koordinatengeometrie im Raum",
+              "text": "Vektorprodukt",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p86",
+              "unterthema": "Grundlagen der Koordinatengeometrie im Raum",
+              "text": "Parallele und orthogonale Vektoren",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p87",
+              "unterthema": "Grundlagen der Koordinatengeometrie im Raum",
+              "text": "Flächeninhalte von Parallelogrammen und Dreiecken, Volumen geeigneter Körper",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p88",
+              "unterthema": "Geraden und Ebenen im Raum",
+              "text": "Lineare Abhängigkeit und Unabhängigkeit",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p89",
+              "unterthema": "Geraden und Ebenen im Raum",
+              "text": "Geradengleichung in Parameterform",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p90",
+              "unterthema": "Geraden und Ebenen im Raum",
+              "text": "Ebenengleichung in Parameterform",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p91",
+              "unterthema": "Geraden und Ebenen im Raum",
+              "text": "Ebenengleichung in Normalen- & Koordinatenform",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p92",
+              "unterthema": "Geraden und Ebenen im Raum",
+              "text": "Ebenengleichung umwandeln: Parameterform <-> Koordinatenform",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p93",
+              "unterthema": "Geraden und Ebenen im Raum",
+              "text": "Punktprobe bei Geraden und Ebenen, Punkte spiegeln bzgl. Gerade oder Ebene",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p94",
+              "unterthema": "Geraden und Ebenen im Raum",
+              "text": "Besondere Lagen von Geraden und Ebenen im Koordinatensystem",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p95",
+              "unterthema": "Geraden und Ebenen im Raum",
+              "text": "Gegenseitige Lage von …; Zwei Geraden; Gerade und Ebene; Zwei Ebenen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p96",
+              "unterthema": "Geraden und Ebenen im Raum",
+              "text": "Schnittwinkel von …; Zwei Geraden; Gerade und Ebene; Zwei Ebenen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p97",
+              "unterthema": "Geraden und Ebenen im Raum",
+              "text": "Abstandsbestimmungen von …; Punkt und Gerade; parallele Geraden; Punkt und Ebene; Gerade und Ebene; parallele Ebenen; Windschiefe Geraden",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "mathe-tb5-p98",
+              "unterthema": "Geraden und Ebenen im Raum",
+              "text": "Kugeln",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "name": "Geschichte",
+      "pruefungsart": "muendlich",
+      "pruefungsdatum": null,
+      "gewicht": 3,
+      "themenbereiche": [
+        {
+          "id": "geschichte-tb1",
+          "titel": "Grundlagen aus vorherigen Jahrgangsstufen",
+          "punkte": [
+            {
+              "id": "geschichte-tb1-p1",
+              "unterthema": "Grundlage für die historische Entwicklung des israelisch-palästinensischen Konflikts",
+              "text": "Antisemitismus (Begriff und Entwicklung)",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb1-p2",
+              "unterthema": "Grundlage für die historische Entwicklung des israelisch-palästinensischen Konflikts",
+              "text": "Shoa, Holocaust",
+              "seitenangabe": null,
+              "stichworte": "Erster und Zweiter Weltkrieg, Antike, Antisemitismus, Demokratie, Holocaust bzw. Shoa, Imperialismus, Judentum, Kalter Krieg, Migration, Nation, Nationalismus, Nationalsozialismus, Terrorismus, UNO",
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb1-p3",
+              "unterthema": "Grundlage für USA, Russland und China im 20. und 21. Jh.",
+              "text": "Grundwissen USA, Kalter Krieg",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb1-p4",
+              "unterthema": "Grundlage für USA, Russland und China im 20. und 21. Jh.",
+              "text": "Grundwissen Sowjetunion",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb1-p5",
+              "unterthema": "Grundlage für USA, Russland und China im 20. und 21. Jh.",
+              "text": "Grundwissen China",
+              "seitenangabe": null,
+              "stichworte": "Zweiter Weltkrieg, Kuba-Krise, Umbruch im Ostblock, Anschlag auf World Trade Center New York, Demokratie, Globalisierung, Hegemonie, Kalter Krieg, Kommunismus, Menschenrechte, NATO, Osterweiterung der EU, Planwirtschaft, Sozialismus, Terrorismus, UNO",
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb1-p6",
+              "unterthema": "Grundlage für Historische Grundlagen moderner demokratischer Staatsordnungen",
+              "text": "Epocheneinteilung",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb1-p7",
+              "unterthema": "Grundlage für Historische Grundlagen moderner demokratischer Staatsordnungen",
+              "text": "Französische Revolution",
+              "seitenangabe": null,
+              "stichworte": "Blütezeit Athens, Kaiserkrönung Karls des Großen, Kaiserkrönung Ottos des Großen, Dreißigjähriger Krieg, Absolutismus in Europa, Amerikanische Unabhängigkeitserklärung, Beginn der Französischen Revolution, Ende des Heiligen Römischen Reiches Deutscher Nation, Absolutismus, Adel, Antike, Aufklärung, Bürger, Bürgertum, Demokratie, Gewaltenteilung, Investiturstreit, Kaiser, König, konstitutionelle Monarchie, Kurfürsten, Menschenrechte, Mittelalter, Monarchie, Neuzeit, Parlament, Polis, Republik, Säkularisation, Stadtrecht, Verfassung, Volkssouveränität, Westfälischer Friede.",
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb1-p8",
+              "unterthema": "Grundlage für: Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+              "text": "Napoleon, Dt. Bund, Hambacher Fest etc.",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb1-p9",
+              "unterthema": "Grundlage für: Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+              "text": "Vereinigungskriege bis zur Gründung des Dt. Kaiserreichs 1871",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb1-p10",
+              "unterthema": "Grundlage für: Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+              "text": "2. Weltkrieg, Versailler Vertrag, Völkerbund",
+              "seitenangabe": null,
+              "stichworte": "Beginn der Französischen Revolution, Ende des Heiligen Römischen Reiches Deutscher Nation, Revolution in Deutschland, Deutsche Reichsgründung, Erster und Zweiter Weltkrieg, deutsch-französischer Freundschaftsvertrag, 1992 Gründung der Europäischen Union, Adenauer, Bismarck, Bürgertum, Demokratie, Deutscher Bund, Deutsches Kaiserreich, europäische Integration, Liberalismus, Napoleon, Nation, Nationalismus, Nationalsozialismus, Osterweiterung der EU, Vertrag von Versailles, Weimarer Republik, Westintegration.",
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "geschichte-tb2",
+          "titel": "Allgemeine Kompetenzen",
+          "punkte": [
+            {
+              "id": "geschichte-tb2-p11",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Operatoren",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb2-p12",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Kritisches Denken und Argumentieren",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb2-p13",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Aktualitätsbezüge herstellen",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb2-p14",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Quellenarbeit: Umgang und Interpretation; Texte; Karikaturen; Bilder; Portraits; Statuen; Schaubilder; …",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb2-p15",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Referieren",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb2-p16",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Hilfsmittelfreie Erarbeitung eines Kurzreferates innerhalb von 30 Minuten",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "geschichte-tb3",
+          "titel": "Akteure internationaler Politik in historischer Perspektive",
+          "punkte": [
+            {
+              "id": "geschichte-tb3-p17",
+              "unterthema": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+              "text": "Diaspora und Zionismus als zentrale Aspekte des Judentums",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb3-p18",
+              "unterthema": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+              "text": "Veränderungen im Nahen Osten um 1900: arabisches Unabhängigkeitsstreben, französische und britische Präsenz, verstärkte jüdische Einwanderung",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb3-p19",
+              "unterthema": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+              "text": "Ringen der jüdischen Bevölkerung um Selbstbestimmung, Gründung Israels als demokratischer Staat",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb3-p20",
+              "unterthema": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+              "text": "zentrale Entwicklungen im israelisch-palästinensischen Konflikt bis 1967: Status von Jerusalem, Situation palästinensischer Flüchtlinge, territoriale Entwicklung",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb3-p21",
+              "unterthema": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+              "text": "Gestaltung und Gefährdung der Friedensbemühungen zwischen Israelis und Palästinensern anhand eines Beispiels (z. B. Osloer Abkommen 1993, Roadmap)",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb3-p22",
+              "unterthema": "USA, Russland und China im 20. und 21. Jh.",
+              "text": "USA als weltpolitischer Akteur seit 1945, u. a. Anspruch als Führungsmacht des freiheitlich-demokratischen Westens, Konfrontation mit dem ideologischen Gegner im Kalten Krieg",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb3-p23",
+              "unterthema": "USA, Russland und China im 20. und 21. Jh.",
+              "text": "Zerfall der Sowjetunion ab den 1980er-Jahren, Neuausrichtung Russlands seit den 1990er-Jahren und ihre weltpolitischen Folgen",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb3-p24",
+              "unterthema": "USA, Russland und China im 20. und 21. Jh.",
+              "text": "Transformation Chinas ab Mitte der 1970er-Jahre und der Weg zur Weltmacht",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb3-p25",
+              "unterthema": "USA, Russland und China im 20. und 21. Jh.",
+              "text": "weltpolitisches Agieren der USA, Russlands und Chinas im Rahmen der UNO in den ersten beiden Jahrzehnten des 21. Jh. an einem Beispiel, z. B. Irak, Syrien, UN-Friedensmission in einer Region Afrikas",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "geschichte-tb4",
+          "titel": "Historische Grundlagen moderner politischer Ordnungsformen und Identifikationsmuster in Europa",
+          "punkte": [
+            {
+              "id": "geschichte-tb4-p26",
+              "unterthema": "Historische Grundlagen moderner demokratischer Staatsordnungen",
+              "text": "Demokratie in der attischen Polis zur Zeit des Perikles: Beschränkung von Herrschaft, direkte Demokratie, exklusive Gleichheit, politische Meinungsbildung",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb4-p27",
+              "unterthema": "Historische Grundlagen moderner demokratischer Staatsordnungen",
+              "text": "Legitimation von Herrschaft im Heiligen Römischen Reich: Verhältnis von geistlicher und weltlicher Gewalt, föderalistisches Prinzip der Gewaltenteilung, bürgerschaftlicher Republikanismus in den Reichsstädten",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb4-p28",
+              "unterthema": "Historische Grundlagen moderner demokratischer Staatsordnungen",
+              "text": "Wandel des politischen Denkens in der Zeit der Aufklärung: Menschenrechte, Volkssouveränität, horizontale Gewaltenteilung, Widerstandsrecht",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb4-p29",
+              "unterthema": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+              "text": "Herausbildung unterschiedlicher Nationsvorstellungen um 1800: „Nation“ als Abstammungsgemeinschaft mit gemeinsamer Kultur, Sprache und Geschichte einerseits sowie das Konzept von „Nation“ als antiständische Integrationsideologie seit der Französischen Revolution andererseits",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb4-p30",
+              "unterthema": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+              "text": "zentrale Fragen der deutschen Nationalstaatsbildung im 19. Jh.: territoriale Aspekte, preußisch-österreichischer Dualismus, Staatsform, Nationalstaatsgründung „von oben“ oder „von unten“",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb4-p31",
+              "unterthema": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+              "text": "Funktion und Wirkung nationaler Selbst- und Fremdbilder am Beispiel des deutsch-französischen Verhältnisses im 19. und in der ersten Hälfte des 20. Jh.",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            },
+            {
+              "id": "geschichte-tb4-p32",
+              "unterthema": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+              "text": "Überwindung nationalistischer Konfrontation im Zuge der europäischen Einigung nach 1945: Europaidee als Streben nach Frieden, Sicherheit, Freiheit und Wohlstand; Bedeutung der deutsch-französischen Verständigung für den europäischen Integrationsprozess bis 2009",
+              "seitenangabe": null,
+              "stichworte": null,
+              "status": "offen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biologie",
+      "name": "Biologie",
+      "pruefungsart": "muendlich",
+      "pruefungsdatum": null,
+      "gewicht": 3,
+      "themenbereiche": [
+        {
+          "id": "biologie-tb1",
+          "titel": "Grundlagen aus vorherigen Jahrgangsstufen",
+          "punkte": [
+            {
+              "id": "biologie-tb1-p1",
+              "unterthema": "Zellbiologie",
+              "text": "Bau einer Zelle, Organelle, Membran",
+              "seitenangabe": "Wb 37",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb1-p2",
+              "unterthema": "Zellbiologie",
+              "text": "Funktion und Aufgaben der Organelle und Membran im Zellstoffwechsel",
+              "seitenangabe": "Wb 37",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb1-p3",
+              "unterthema": "Zellbiologie",
+              "text": "Unterschiede Tier, Pflanze, Prokaryot",
+              "seitenangabe": "Wb 37",
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "biologie-tb2",
+          "titel": "Allgemeine Kompetenzen",
+          "punkte": [
+            {
+              "id": "biologie-tb2-p4",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Operatoren",
+              "seitenangabe": "Wb 10-11, Wb 16-17",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb2-p5",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Quellenarbeit (z.B. Diagramme)",
+              "seitenangabe": "Wb 10-11, Wb 16-17",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb2-p6",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Referieren",
+              "seitenangabe": "Wb 10-11, Wb 16-17",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb2-p7",
+              "unterthema": "Vorbereitung auf die Prüfungssituation",
+              "text": "Hilfsmittelfreie Erarbeitung eines Kurzreferates innerhalb von 30 Minuten",
+              "seitenangabe": "Wb 10-11, Wb 16-17",
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "biologie-tb3",
+          "titel": "Fachliche Kompetenzen",
+          "punkte": [
+            {
+              "id": "biologie-tb3-p8",
+              "unterthema": "Sachkompetenz",
+              "text": "Biologische Sachverhalte betrachten",
+              "seitenangabe": "Wb 18-19",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb3-p9",
+              "unterthema": "Sachkompetenz",
+              "text": "Zusammenhänge in lebenden Systemen betrachten",
+              "seitenangabe": "Wb 18-19",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb3-p10",
+              "unterthema": "Erkenntnisgewinnungskompetenz",
+              "text": "Fragestellungen und Hypothesen auf Basis von Beobachtungen und Theorien entwickeln",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb3-p11",
+              "unterthema": "Erkenntnisgewinnungskompetenz",
+              "text": "Fachspezifische Modelle und Verfahren charakterisieren, auswählen und zur Untersuchung von Sachverhalten nutzen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb3-p12",
+              "unterthema": "Erkenntnisgewinnungskompetenz",
+              "text": "Erkenntnisprozesse und Ergebnisse interpretieren und reflektieren",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb3-p13",
+              "unterthema": "Erkenntnisgewinnungskompetenz",
+              "text": "Merkmale wissenschaftlicher Aussagen und Methoden charakterisieren und reflektieren",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb3-p14",
+              "unterthema": "Kommunikationskompetenz",
+              "text": "Informationen erschließen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb3-p15",
+              "unterthema": "Kommunikationskompetenz",
+              "text": "Informationen aufbereiten",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb3-p16",
+              "unterthema": "Kommunikationskompetenz",
+              "text": "Informationen austauschen und wissenschaftlich diskutieren",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb3-p17",
+              "unterthema": "Bewertungskompetenz",
+              "text": "Sachverhalte und Informationen multiperspektivisch beurteilen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb3-p18",
+              "unterthema": "Bewertungskompetenz",
+              "text": "Kriteriengeleitet Meinungen bilden und Entscheidungen treffen",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb3-p19",
+              "unterthema": "Bewertungskompetenz",
+              "text": "Entscheidungsprozesse und Folgen reflektieren",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "biologie-tb4",
+          "titel": "Neuronale Informationsverarbeitung",
+          "punkte": [
+            {
+              "id": "biologie-tb4-p20",
+              "unterthema": null,
+              "text": "Bau einer Nervenzelle",
+              "seitenangabe": "Wb 22-23, St 2-4",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb4-p21",
+              "unterthema": null,
+              "text": "Aufbau einer Biomembran nach dem Flüssig-Mosaik-Modell; freie Diffusion, aktiver und passiver Transport, selektive Permeabilität",
+              "seitenangabe": "Wb 26-27, 30-31, 34-35, St 2-10",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb4-p22",
+              "unterthema": null,
+              "text": "Ruhepotential: Modellvorstellung zur Entstehung und Aufrechterhaltung; Potentialmessungen",
+              "seitenangabe": "Wb 40-41, St 11-14",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb4-p23",
+              "unterthema": null,
+              "text": "Aktionspotential: Ionenkanäle und Ionenbewegungen, zeitlicher Verlauf, absolute und relative Refraktärphase, Alles-oder-Nichts-Prinzip, Codierung der Information (Reizstärke, Reizdauer)",
+              "seitenangabe": "Wb 42-43, St 14-20",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb4-p24",
+              "unterthema": null,
+              "text": "myelinisierte und nicht-myelinisierte Nervenfaser, Kosten-Nutzen-Analyse von kontinuierlicher und saltatorischer Erregungsleitung",
+              "seitenangabe": "Wb 44-45, St 21-24",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb4-p25",
+              "unterthema": null,
+              "text": "elektrochemische Vorgänge an einer erregenden chemischen Synapse: Prinzip der Erregungsübertragung, Schlüssel-Schloss-Modell am Rezeptor",
+              "seitenangabe": "Wb 46, 132-133, St 29-30, 37-38 oben",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb4-p26",
+              "unterthema": null,
+              "text": "Prinzip der Stoffeinwirkung an der neuromuskulären Synapse; Synapsen als Angriffsorte für Medikamente und Suchtmittel",
+              "seitenangabe": "Wb 47-51, St 30-34",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb4-p27",
+              "unterthema": null,
+              "text": "Symptome der Depression; Erklärung durch Monoamin-Hypothese, Vulnerabilitäts-Stress-Modell; Therapie durch Serotonin-Wiederaufnahmehemmer; psychische und soziale Folgen für Betroffene; Umgang mit Betroffenen (Stigmatisierung)",
+              "seitenangabe": "Wb 52-53, St 34-36",
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "biologie-tb5",
+          "titel": "Ökologie und Biodiversität",
+          "punkte": [
+            {
+              "id": "biologie-tb5-p28",
+              "unterthema": "Dynamische Prozesse in Ökosystemen",
+              "text": "Biotop: abiotische Faktoren (Temperatur, Licht, Wasser, ggf. weitere), geeignete Messverfahren",
+              "seitenangabe": "Wb 18-19, 190-191, 194-203, 206-209, St 146-155",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb5-p29",
+              "unterthema": "Dynamische Prozesse in Ökosystemen",
+              "text": "Biozönose: biotische Faktoren, Verfahren zur qualitativen Erfassung von Arten in einem Areal; Nahrungsnetz (Produzenten, Konsumenten (auch Destruenten)), Kohlenstoffatomkreislauf und Energiefluss",
+              "seitenangabe": "Wb 204-205, St 155-158",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb5-p30",
+              "unterthema": "Dynamische Prozesse in Ökosystemen",
+              "text": "Einfluss abiotischer Faktoren auf Individuen: Toleranzkurven (Maximum, Minimum, Optimum, ökologische Potenz); Generalisten, Spezialisten",
+              "seitenangabe": "Wb 210-213, St 158-166",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb5-p31",
+              "unterthema": "Dynamische Prozesse in Ökosystemen",
+              "text": "Einfluss biotischer Faktoren auf Individuen (intra- und interspezifische Beziehungen): Konkurrenz, Koexistenz, Symbiose, Prädation (Carnivorie, Herbivorie, Parasitismus)",
+              "seitenangabe": "Wb 214-217",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb5-p32",
+              "unterthema": "Dynamische Prozesse in Ökosystemen",
+              "text": "ökologische Nische, Konkurrenzvermeidung",
+              "seitenangabe": "Wb 218-225, St 166-173, 178-180, 182-185",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb5-p33",
+              "unterthema": "Dynamische Prozesse in Ökosystemen",
+              "text": "idealisierte Populationsentwicklung: Wachstumsphasen (u. a. exponentielles Wachstum); Einfluss von abiotischen und biotischen Umweltfaktoren (u. a. Konkurrenz, Räuber-Beute-Beziehungen) auf die Entwicklung von Populationen (logistisches Wachstum); Umweltkapazität; biologisches Gleichgewicht; Neobiota; Populationsentwicklung des Menschen",
+              "seitenangabe": "Wb 232-233, St 187-188, 188-190",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb5-p34",
+              "unterthema": "Anthropogene Einflüsse auf Ökosysteme und der Wert der Biodiversität",
+              "text": "ökonomische Kosten menschlicher Einflussnahme auf ein Ökosystem u. a. Folgen des anthropogen bedingten Treibhauseffekts, Konzept der Ökosystemleistungen in verschiedenen Bereichen (regulierend, unterstützend, bereitstellend, kulturell); Bedeutung und Erhalt der Biodiversität",
+              "seitenangabe": "Wb 238-245, 248-249, St 199-204, 212",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb5-p35",
+              "unterthema": "Anthropogene Einflüsse auf Ökosysteme und der Wert der Biodiversität",
+              "text": "Monetarisierung von ausgewählten Ökosystemen; Kosten-Nutzen-Analyse von menschlichen Eingriffen (Erhaltungs- und Renaturierungsmaßnahmen); Prozessschutz; Vorteile und Grenzen der ökonomischen Sichtweise; nachhaltige Nutzung, Ökosystemmanagement; Ursache-Wirkungszusammenhänge",
+              "seitenangabe": "Wb 246-247, St 214-218",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb5-p36",
+              "unterthema": "Anthropogene Einflüsse auf Ökosysteme und der Wert der Biodiversität",
+              "text": "anthropozentrische Bewertung der Natur; Notwendigkeit einer Werteabwägung",
+              "seitenangabe": "Wb 254-257, St 220-222",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb5-p37",
+              "unterthema": "Ökologie der Biosphäre",
+              "text": "Zusammenwirken unterschiedlicher (natur)wissenschaftlicher Disziplinen bei der Untersuchung globaler Veränderungen von Ökosystemen; ethische Bewertung verschiedener Handlungsoptionen durch eine Priorisierung von Werten",
+              "seitenangabe": "Wb 268-269",
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "biologie-tb6",
+          "titel": "Stoffwechselphysiologie der Zelle",
+          "punkte": [
+            {
+              "id": "biologie-tb6-p38",
+              "unterthema": "Aufbau von energiereichen Stoffen (Assimilation)",
+              "text": "Gesamtgleichung der Photosynthese als Redoxreaktion (Stoffumwandlung, Energieumwandlung, Energieentwertung); Assimilation durch photoautotrophe Organismen",
+              "seitenangabe": "Wb 88-91, St 78-81",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb6-p39",
+              "unterthema": "Aufbau von energiereichen Stoffen (Assimilation)",
+              "text": "Photosyntheserate in Abhängigkeit von verschiedenen abiotischen Faktoren: Lichtqualität (Absorptions- und Wirkungsspektrum der Photosynthese), Beleuchtungsstärke, Kohlenstoffdioxid-Konzentration, Temperatur; ökologische Bedeutung der Außenfaktoren; Maßnahmen zur Ertragssteigerung",
+              "seitenangabe": "Wb 98-101, St 81-86",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb6-p40",
+              "unterthema": "Aufbau von energiereichen Stoffen (Assimilation)",
+              "text": "Photosynthesefarbstoffe (u. a. Chlorophylle, β-Carotin); Prinzip der Chromatographie",
+              "seitenangabe": "Wb 96-97, St 88-89",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb6-p41",
+              "unterthema": "Aufbau von energiereichen Stoffen (Assimilation)",
+              "text": "Angepasstheiten der Pflanze an die Photosynthese: Absorption von Licht (Aufbau von Schatten- und Sonnenblättern, Feinbau des Chloroplasten (elektronenoptisches Bild)), Aufnahme von Kohlenstoffdioxid über Spaltöffnungen, Verdunstungsschutz (Blattfläche, Epidermis mit Cuticula, Spaltöffnungen)",
+              "seitenangabe": "Wb 102-104, 106-109, 1250-121, St 86-88",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb6-p42",
+              "unterthema": "Aufbau von energiereichen Stoffen (Assimilation)",
+              "text": "energetisches Modell der lichtabhängigen Reaktionen: Zerlegung von Wasser, nicht-zyklischer Elektronentransport an der Thylakoidmembran, Bildung von NADPH; Bildung von ATP nach der chemiosmotischen Theorie, ATP/ADP-System",
+              "seitenangabe": "Wb 112-113, 116-117, St 89-97",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb6-p43",
+              "unterthema": "Aufbau von energiereichen Stoffen (Assimilation)",
+              "text": "wesentliche Schritte des Calvin-Zyklus: Fixierungsphase, Reduktionsphase, Regenerationsphase, Bildung von Glucose",
+              "seitenangabe": "Wb 118-119, St 97-99",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb6-p44",
+              "unterthema": "Aufbau von energiereichen Stoffen (Assimilation)",
+              "text": "Zusammenhang der lichtabhängigen und lichtunabhängigen Reaktionen (Primär- und Sekundärreaktionen)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb6-p45",
+              "unterthema": "Umbau von Stoffen",
+              "text": "Übersicht über die Bedeutung des Photosyntheseprodukts Glucose für die Pflanze, als Nährstoff für heterotrophe Lebewesen und für den enzymkatalysierten Umbau in körpereigene Reserve- und Baustoffe (u. a. Kohlenhydrate, Fette, Aminosäuren); nachwachsende Rohstoffe",
+              "seitenangabe": "Wb 92-93, 142-143, St 109-112",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb6-p46",
+              "unterthema": "Umbau von Stoffen",
+              "text": "Regulation von Stoffwechselprozessen durch Enzyme; reversible Hemmung (kompetitiv und nicht-kompetitiv); Aktivierung und Inaktivierung; Schlüssel-Schloss-Modell",
+              "seitenangabe": "Wb 144-149, St 112-115 oben, 117-120",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb6-p47",
+              "unterthema": "Abbau von energiereichen Stoffen (Dissimilation)",
+              "text": "Milchsäuregärung und alkoholische Gärung als Redoxreaktionen (Stoffumwandlung, Energieumwandlung, Energieentwertung): Glykolyse (Umsetzung von Glucose zu Brenztraubensäure unter Bildung von ATP und NADH (ohne Strukturformeln)), Regeneration von NAD+; Bedeutung im Alltag",
+              "seitenangabe": "Wb 162-163, 166-167, 176-177, St 124-128",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb6-p48",
+              "unterthema": "Abbau von energiereichen Stoffen (Dissimilation)",
+              "text": "aerober Abbau durch Redoxreaktionen (Stoffumwandlung, Energieumwandlung, Energieentwertung) im Überblick: Glykolyse im Zytoplasma, Stofftransport zwischen Kompartimenten, Abbau von Brenztraubensäure im Mitochondrium zu Kohlenstoffdioxid mit Bildung von NADH und FADH2 als energiereiche Zwischenspeicher (oxidative Decarboxylierung, Tricarbonsäurezyklus), Regeneration von NAD+ und FAD durch Übertragung von Elektronen und Protonen auf Sauerstoff-Moleküle in der Atmungskette, Bildung eines Protonengradienten zur chemiosmotischen Bildung von ATP",
+              "seitenangabe": "Wb 164-165, 170-175, St 128-134",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb6-p49",
+              "unterthema": "Abbau von energiereichen Stoffen (Dissimilation)",
+              "text": "Vergleich Photosynthese und Zellatmung: Feinbau von Chloroplast und Mitochondrium (Kompartimentierung, Oberflächenvergrößerung, Membransystem); biochemische Prinzipien (Prinzip einer Elektronentransportkette, Protonengradient, Enzymkatalyse, Prinzip des zyklischen Prozesses, Zerlegung in Teilschritte, ggf. weitere); Zusammenhang von auf- und abbauendem Stoffwechsel",
+              "seitenangabe": "St 135 unten-138 oben",
+              "status": "offen"
+            },
+            {
+              "id": "biologie-tb6-p50",
+              "unterthema": "Abbau von energiereichen Stoffen (Dissimilation)",
+              "text": "Stoff- und Energiebilanz des anaeroben bzw. aeroben Abbaus von Glucose",
+              "seitenangabe": "Wb 178-181",
+              "status": "offen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spanisch",
+      "name": "Spanisch",
+      "pruefungsart": "muendlich",
+      "pruefungsdatum": null,
+      "gewicht": 3,
+      "themenbereiche": [
+        {
+          "id": "spanisch-tb1",
+          "titel": "13/1 – Medien in der Lebenswelt junger Menschen",
+          "punkte": [
+            {
+              "id": "spanisch-tb1-p1",
+              "unterthema": null,
+              "text": "el mundo digital y medios de comunicación, inkl. aktuelle Entwicklungen (adelante + atope)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "spanisch-tb1-p2",
+              "unterthema": null,
+              "text": "encontrar su propio camino (atope)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "spanisch-tb1-p3",
+              "unterthema": null,
+              "text": "lenguaje juvenil",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "spanisch-tb2",
+          "titel": "13/1 – Spaniens Ostküste",
+          "punkte": [
+            {
+              "id": "spanisch-tb2-p1",
+              "unterthema": null,
+              "text": "Las Baleares (atope)",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "spanisch-tb3",
+          "titel": "13/1 – Spanische Geschichte",
+          "punkte": [
+            {
+              "id": "spanisch-tb3-p1",
+              "unterthema": null,
+              "text": "guerra civil, franquismo, transición/democracia (atope)",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "spanisch-tb4",
+          "titel": "13/2 – Cono sur",
+          "punkte": [
+            {
+              "id": "spanisch-tb4-p1",
+              "unterthema": null,
+              "text": "Argentina, inkl. voseo (atope)",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "spanisch-tb5",
+          "titel": "13/2 – Gesellschaft im Wandel",
+          "punkte": [
+            {
+              "id": "spanisch-tb5-p1",
+              "unterthema": null,
+              "text": "la vida en el futuro, inkl. aktuelle Entwicklungen (adelante)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "spanisch-tb5-p2",
+              "unterthema": null,
+              "text": "un mundo sin fronteras (adelante) + un mundo en movimiento (atope)",
+              "seitenangabe": null,
+              "status": "offen"
+            },
+            {
+              "id": "spanisch-tb5-p3",
+              "unterthema": null,
+              "text": "un mundo sin plástico (adelante)",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        },
+        {
+          "id": "spanisch-tb6",
+          "titel": "13/2 – LEKTÜRE: Manuel Rivas: “La lengua de las mariposas”",
+          "punkte": [
+            {
+              "id": "spanisch-tb6-p1",
+              "unterthema": null,
+              "text": "informaciones generales y resumen – interpretación",
+              "seitenangabe": null,
+              "status": "offen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kunst",
+      "name": "Kunst",
+      "pruefungsart": "muendlich",
+      "pruefungsdatum": null,
+      "gewicht": 3,
+      "themenbereiche": [],
+      "checklistePending": true
+    }
+  ]
+}
