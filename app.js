@@ -758,9 +758,97 @@ function renderAll() {
   renderHeute();
   renderCountdowns();
   renderOverall();
+  renderStempel();
+  renderSessions();
   renderLernplan();
   renderFaecher();
   renderVerlauf();
+}
+
+function wochenStart() {
+  const d = todayMidnight();
+  d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); // Montag dieser Woche
+  return d.getTime();
+}
+
+function lernzeitDieseWoche() {
+  const ab = wochenStart();
+  // shortcut: eine Sitzung zählt zur Woche ihres Starts (Sonntag→Montag über Mitternacht), reicht fürs Wochenziel
+  let ms = (state.lernzeiten || []).filter((s) => s.start >= ab).reduce((sum, s) => sum + (s.ende - s.start), 0);
+  if (state.laufendSeit) ms += Date.now() - Math.max(state.laufendSeit, ab);
+  return ms;
+}
+
+function formatDauer(ms) {
+  const min = Math.floor(ms / 60000);
+  return `${Math.floor(min / 60)} h ${min % 60} min`;
+}
+
+function formatUhr(ms) {
+  const s = Math.floor(ms / 1000);
+  const zwei = (n) => String(n).padStart(2, "0");
+  return `${zwei(Math.floor(s / 3600))}:${zwei(Math.floor(s / 60) % 60)}:${zwei(s % 60)}`;
+}
+
+function renderStempel() {
+  const laeuft = !!state.laufendSeit;
+  const btn = document.getElementById("btn-stempel");
+  btn.textContent = laeuft ? "⏹ Lernen beenden" : "▶ Lernen starten";
+  btn.classList.toggle("laeuft", laeuft);
+
+  const uhr = document.getElementById("stempel-uhr");
+  uhr.hidden = !laeuft;
+  if (laeuft) uhr.textContent = "⏱ " + formatUhr(Date.now() - state.laufendSeit);
+
+  const ziel = state.wochenzielStunden || 0;
+  const ms = lernzeitDieseWoche();
+  const pct = ziel ? Math.min(100, Math.round((ms / (ziel * 3600000)) * 100)) : 0;
+  document.getElementById("stempel-status").textContent =
+    `Diese Woche: ${formatUhr(ms)}` + (ziel ? ` von ${ziel} h (${pct} %)` : " – setz dir unten ein Wochenziel");
+  document.getElementById("stempel-bar").style.width = pct + "%";
+
+  const input = document.getElementById("wochenziel-input");
+  if (document.activeElement !== input) input.value = ziel || "";
+}
+
+function renderSessions() {
+  const liste = state.lernzeiten || [];
+  document.getElementById("session-titel").textContent = `Lernsessions anzeigen (${liste.length})`;
+  const ul = document.getElementById("session-liste");
+  ul.innerHTML = "";
+  if (!liste.length) {
+    ul.innerHTML = '<li class="fach-meta">Noch keine Session – starte oben deine erste.</li>';
+    return;
+  }
+  const zeit = (t) => new Date(t).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
+  for (const s of [...liste].reverse()) {
+    const tag = new Date(s.start).toLocaleDateString("de-DE", { weekday: "short", day: "2-digit", month: "2-digit" });
+    const li = document.createElement("li");
+    li.innerHTML = `<span>${tag} · ${zeit(s.start)}–${zeit(s.ende)} Uhr</span><span class="session-dauer">${formatDauer(s.ende - s.start)}</span>`;
+    ul.appendChild(li);
+  }
+}
+
+function setupStempel() {
+  document.getElementById("btn-stempel").addEventListener("click", () => {
+    if (state.laufendSeit) {
+      state.lernzeiten = state.lernzeiten || [];
+      state.lernzeiten.push({ start: state.laufendSeit, ende: Date.now() });
+      state.laufendSeit = null;
+    } else {
+      state.laufendSeit = Date.now();
+    }
+    saveState();
+    renderStempel();
+    renderSessions();
+  });
+  const input = document.getElementById("wochenziel-input");
+  input.addEventListener("change", () => {
+    state.wochenzielStunden = Math.max(0, parseFloat(input.value) || 0);
+    saveState();
+    renderStempel();
+  });
+  setInterval(() => state.laufendSeit && renderStempel(), 1000);
 }
 
 function setupFilterBar() {
@@ -849,6 +937,7 @@ async function init() {
   renderAll();
   setupBackup();
   setupFilterBar();
+  setupStempel();
 }
 
 init();

@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-title" content="Lernplaner" />
 <meta name="theme-color" content="#8b5cf6" />
-<link rel="stylesheet" href="style.css?v=16" />
+<link rel="stylesheet" href="style.css?v=18" />
 </head>
 <body>
 <div class="wrap">
@@ -37,6 +37,19 @@
 
   <section class="lernplan">
     <h2>Lernplan bis 01.02.2027</h2>
+    <div class="stempel">
+      <button id="btn-stempel" class="stempel-btn" type="button"></button>
+      <div class="stempel-info">
+        <div id="stempel-uhr" class="stempel-uhr" hidden></div>
+        <div id="stempel-status" class="fach-meta"></div>
+        <div class="progress-bar"><div id="stempel-bar"></div></div>
+        <label class="fach-meta">Wochenziel: <input id="wochenziel-input" type="number" min="0" max="80" step="0.5" inputmode="decimal" /> Stunden</label>
+      </div>
+      <details class="sessions">
+        <summary id="session-titel"></summary>
+        <ul id="session-liste"></ul>
+      </details>
+    </div>
     <div id="lernplan-status" class="plan-status"></div>
     <div id="lernplan-pensum" class="fach-meta"></div>
     <div id="lernplan-rueckblick" class="rueckblick"></div>
@@ -75,6 +88,6 @@
 
 </div>
 
-<script src="app.js?v=17"></script>
+<script src="app.js?v=19"></script>
 </body>
 </html>

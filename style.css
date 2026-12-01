@@ -679,6 +679,97 @@ section.lernplan ul.punkte {
   margin-top: 28px;
 }
 
+.stempel {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 10px 0 6px;
+  padding: 12px;
+  background: rgba(var(--accent-rgb), 0.08);
+  border: 1px solid rgba(var(--accent-rgb), 0.18);
+  border-radius: 14px;
+}
+
+.stempel-btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 100ms var(--ease-out), background-color 160ms var(--ease-out);
+}
+
+.stempel-btn:active {
+  transform: scale(0.96);
+}
+
+.stempel-btn.laeuft {
+  background: var(--danger);
+}
+
+.stempel-info {
+  flex: 1 1 220px;
+}
+
+.stempel-uhr {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+#stempel-status {
+  font-variant-numeric: tabular-nums;
+}
+
+.sessions {
+  flex: 1 1 100%;
+}
+
+.sessions summary {
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.sessions ul {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.sessions li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 0;
+  font-size: 0.82rem;
+  border-top: 1px solid var(--glass-border);
+}
+
+.session-dauer {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.stempel-info input {
+  width: 4.5em;
+  font: inherit;
+  color: var(--text);
+  background: var(--glass-strong);
+  border: 1px solid var(--glass-border);
+  border-radius: 6px;
+  padding: 2px 6px;
+}
+
 .rueckblick {
   font-size: 0.85rem;
   margin: 8px 0 2px;
